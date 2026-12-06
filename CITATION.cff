@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "UpagrahaPath"
+abstract: "A real-time satellite tracker and ground-station learning application in Assamese, English, and Hindi, featuring pass prediction, Doppler tracking, SatDump Meteor weather satellite recording integration, and interactive orbital lessons."
+authors:
+  - family-names: "Talukdar"
+    given-names: "Amit"
+    affiliation: "Dibrugarh University"
+version: "1.0.0"
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/YOUR-GITHUB-USERNAME/UpagrahaPath"
+keywords:
+  - satellite-tracker
+  - assamese
+  - hindi
+  - sgp4
+  - satdump
+  - rtl-sdr
+  - ground-station
+  - meteor-m
