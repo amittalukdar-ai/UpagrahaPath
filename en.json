@@ -1,0 +1,530 @@
+{
+ "concepts": {
+  "orbit": {
+   "t": "Orbit",
+   "s": "The path a satellite follows around the Earth.",
+   "b": "A satellite is always falling towards the Earth, but it also moves sideways so fast that the ground curves away beneath it. It keeps falling and keeps missing. That never-ending fall is an orbit, and no engine is needed to stay in it.",
+   "e": "Whirl a stone tied to a string over your head. The string pulls it inwards, but its speed keeps it going round. For a satellite, gravity is the string."
+  },
+  "altitude": {
+   "t": "Altitude (height)",
+   "s": "How high the satellite is above the ground, in kilometres.",
+   "b": "Weather satellites like Meteor fly about 830 km up; the ISS about 420 km. Lower satellites are closer, so their signal is stronger, but they cross your sky faster. Very high ones, at 36,000 km, seem to stand still.",
+   "e": "830 km is about the straight-line distance from Dibrugarh to Kolkata, but straight up!"
+  },
+  "period": {
+   "t": "Orbital period",
+   "s": "The time a satellite takes to go once around the Earth.",
+   "b": "Low satellites are fast: Meteor goes round in about 101 minutes, so it circles the Earth about 14 times a day. The higher the orbit, the longer one trip takes.",
+   "e": "Like runners on a round track: the inside lane is shorter, so that runner comes back round sooner. Low satellites also run faster."
+  },
+  "inclination": {
+   "t": "Inclination (tilt)",
+   "s": "How much the orbit is tilted compared with the equator.",
+   "b": "0° means the satellite circles above the equator; 90° means it goes over the North and South Poles. Meteor's orbit is tilted about 98°: it passes near both poles, and as the Earth turns below it, it sees every place on Earth twice a day.",
+   "e": "Think of the orbit as a hoop around a ball: tilt the hoop and it passes over different parts of the ball."
+  },
+  "elevation": {
+   "t": "Elevation",
+   "s": "How high in the sky the satellite is: 0° at the horizon, 90° straight overhead.",
+   "b": "0° is the horizon, where the sky meets the ground; 90° is straight above your head. The higher the satellite, the closer it is and the stronger its signal. Below about 20°, trees and buildings often block it.",
+   "e": "Hold your arm out straight and make a fist: one fist is about 10°. A satellite at 30° is about three fists above the horizon."
+  },
+  "azimuth": {
+   "t": "Azimuth (direction)",
+   "s": "Which compass direction to face, in degrees from North.",
+   "b": "Start facing North (0°) and turn clockwise: East is 90°, South 180°, West 270°. Azimuth and elevation together tell you exactly where in the sky to look.",
+   "e": "Like a clock lying flat on the ground, with North at 12 o'clock and East at 3 o'clock."
+  },
+  "min_elevation": {
+   "t": "Minimum elevation",
+   "s": "Passes that never climb higher than this are not shown.",
+   "b": "Very low passes are far away and usually blocked by trees and houses, so they rarely give good signals. Jonaki hides them to keep your list useful. 20° is a good start; lower it if your antenna has a clear, open view.",
+   "e": "Like the wall around your courtyard: a kite flying lower than the wall stays hidden from you."
+  },
+  "coordinates": {
+   "t": "Latitude, longitude and height",
+   "s": "Your exact place on Earth, which Jonaki needs for its calculations.",
+   "b": "Latitude says how far north of the equator you are (Dibrugarh: about 27.5° N). Longitude says how far east of Greenwich in London (Dibrugarh: about 94.9° E). Height is above sea level. With these, Jonaki works out when and where each satellite appears in your sky.",
+   "e": "Like an address for the whole planet: latitude is the street, longitude is the house number."
+  },
+  "pass": {
+   "t": "Pass",
+   "s": "One visit of a satellite across your sky, from rising to setting.",
+   "b": "A satellite rises above the horizon, climbs to its highest point and sets on the other side. For Meteor a pass lasts up to about 15 minutes. You can only receive its signal during a pass.",
+   "e": "Like a train at a level crossing: it appears at one end, rushes past and disappears at the other."
+  },
+  "rise_set": {
+   "t": "Rise and set times",
+   "s": "When the satellite comes above your horizon and when it goes below it.",
+   "b": "Rise (also called AOS, acquisition of signal) is when the satellite appears above the horizon; set (LOS, loss of signal) is when it disappears. In practice the signal starts a little after rise and stops a little before set, while the satellite is still low.",
+   "e": "Just like sunrise and sunset, only several times a day and a few minutes apart."
+  },
+  "max_elevation": {
+   "t": "Highest point (max elevation)",
+   "s": "The highest the satellite climbs during a pass: the best single sign of a good pass.",
+   "b": "A pass that climbs to 70° goes almost overhead: it comes close, gives a strong signal and stays longer. A pass that only reaches 15° stays low and far away. For pictures, passes above about 30–40° work best.",
+   "e": "Like a ball thrown high over your head compared with one rolled along the far edge of the field."
+  },
+  "duration": {
+   "t": "Duration",
+   "s": "How long the satellite stays above your horizon during a pass.",
+   "b": "High passes last longer, up to about 15 minutes for Meteor; low passes are short. A longer pass gives more time to receive, so a longer picture.",
+   "e": "Like a longer phone call: more time to say more."
+  },
+  "quality": {
+   "t": "Pass quality",
+   "s": "Jonaki's simple rating of a pass, based on its highest point.",
+   "b": "Excellent: higher than 60°. Good: 35–60°. Fair: lower than that. Excellent and good passes give the best signals and the biggest pictures. Fair passes are worth a try if your antenna has an open view.",
+   "e": "Like a weather forecast that simply says 'sunny', 'cloudy' or 'rainy'."
+  },
+  "frequency": {
+   "t": "Frequency",
+   "s": "How many times per second a radio wave wiggles, in megahertz (MHz).",
+   "b": "1 MHz is one million wiggles every second. Every transmitter uses its own frequency so that they don't mix: Meteor sends pictures on 137.9 MHz and the ISS speaks on 145.8 MHz. To receive a satellite, your radio must listen on its frequency.",
+   "e": "Like FM stations: tune to the right number to hear the right programme."
+  },
+  "wavelength": {
+   "t": "Wavelength",
+   "s": "The length of one radio wave, from one crest to the next.",
+   "b": "Radio waves travel at the speed of light. Divide that speed by the frequency and you get the wavelength. At 137.9 MHz one wave is about 2.2 metres long. Higher frequencies have shorter waves.",
+   "e": "Like ripples in a pond: fast wiggles make ripples close together, slow wiggles make them far apart."
+  },
+  "antenna": {
+   "t": "Antenna (QFH)",
+   "s": "The part that catches the radio waves from the satellite.",
+   "b": "An antenna works best when its size matches the wavelength. A QFH (quadrifilar helix) antenna is made of two twisted loops; it hears the whole sky at once, so it never has to turn to follow the satellite. Put it outside, with a clear view of the sky.",
+   "e": "Like a fishing net: the net must suit the fish you want to catch."
+  },
+  "doppler": {
+   "t": "Doppler effect",
+   "s": "The frequency moves up as a satellite comes closer and down as it moves away.",
+   "b": "When a satellite comes towards you, its waves are squeezed together, so you receive a slightly higher frequency. When it moves away, they are stretched, so the frequency is lower. At 137.9 MHz the shift is up to about 3 kHz either way. SatDump follows it automatically for Meteor pictures.",
+   "e": "An ambulance siren sounds higher as it comes towards you and lower once it has passed. The siren didn't change; its movement did."
+  },
+  "range": {
+   "t": "Distance (range)",
+   "s": "How far the satellite is from you right now, in kilometres.",
+   "b": "A satellite is closest at the highest point of a pass and farthest near the horizon. Meteor is about 830 km away when overhead, but more than 3,000 km away at the horizon. The farther it is, the weaker its signal.",
+   "e": "Like a friend calling you: easy to hear up close, hard from across the field."
+  },
+  "range_rate": {
+   "t": "Range rate",
+   "s": "How fast the distance to the satellite is changing. Minus means it is coming closer.",
+   "b": "A negative range rate means the satellite is coming towards you; a positive one means it is going away. At the highest point it is close to zero. The range rate is what causes the Doppler shift.",
+   "e": "Like a bus on a straight road: it comes closer, passes you, then moves away."
+  },
+  "tle": {
+   "t": "TLE (orbit data)",
+   "s": "Two lines of numbers that describe a satellite's orbit.",
+   "b": "A TLE (two-line element set) is a snapshot of an orbit: its tilt, its roundness, how many trips it makes each day, and when the snapshot was taken. Jonaki downloads fresh TLEs from CelesTrak and uses them to calculate every pass.",
+   "e": "Like a train timetable: with it, you can work out when the train will reach your station."
+  },
+  "norad": {
+   "t": "NORAD ID",
+   "s": "A satellite's catalogue number, like a roll number at school.",
+   "b": "Every object launched into orbit gets its own number. Meteor-M2 4 is 59051 and the ISS is 25544. Names can change or repeat, but the number never does, so apps use it to be sure they mean the same satellite.",
+   "e": "Like roll numbers: two students can share a name, never a roll number."
+  },
+  "tle_age": {
+   "t": "Age of orbit data",
+   "s": "How old the orbit snapshot (TLE) is. Fresher data gives more accurate times.",
+   "b": "Thin air and other small forces slowly change every orbit, so an old snapshot slowly drifts from the truth. After a few days, predicted times can be off by seconds; after a few weeks, by minutes. Jonaki updates the data by itself when it is older than 2 days.",
+   "e": "Like a map of a growing town: the newer the map, the more you can trust it."
+  },
+  "sdr": {
+   "t": "SDR (software-defined radio)",
+   "s": "A small USB radio whose tuning and decoding are done by software on the laptop.",
+   "b": "The RTL-SDR dongle turns radio waves into numbers and sends them to the laptop. Programs like SatDump then do the clever part: finding the signal and turning it into pictures. One cheap dongle can listen to everything from FM radio to satellites.",
+   "e": "Like a microphone that records everything, while the laptop decides what to listen to."
+  },
+  "gain": {
+   "t": "Gain",
+   "s": "How much the radio amplifies the signal, in decibels (dB).",
+   "b": "Too little gain and the satellite is lost in the radio's own hiss. Too much and strong nearby stations overload the radio and create fake signals. For Meteor, start around 30 dB and adjust while watching the signal (SNR).",
+   "e": "Like the volume knob of a speaker: too low and you hear nothing, too high and it crackles."
+  },
+  "sample_rate": {
+   "t": "Sample rate",
+   "s": "How many measurements per second the radio sends to the laptop.",
+   "b": "At 1.024 MHz the radio measures the signal 1,024,000 times every second and covers about 1 MHz of radio space. The Meteor signal is only about 0.12 MHz wide, so that is plenty. Higher rates give more room but make the laptop work harder.",
+   "e": "Like frames per second in a video: more frames catch faster movement but make bigger files."
+  },
+  "bias_tee": {
+   "t": "Bias tee",
+   "s": "Sends a small current up the antenna cable to power an amplifier (LNA).",
+   "b": "Some setups have a small amplifier (LNA) near the antenna that needs power. The bias tee sends that power through the same cable that brings the signal down. If you have no LNA, keep it OFF: some antennas are a short circuit for this power.",
+   "e": "Like a phone charging cable that also carries data: one cable doing two jobs."
+  },
+  "driver": {
+   "t": "Driver (Zadig)",
+   "s": "A small piece of Windows software that lets programs talk to the dongle.",
+   "b": "Windows first thinks the RTL-SDR is a TV stick. The free tool Zadig installs the 'WinUSB' driver so that SatDump can use it as a radio. You do this only once: open Zadig, choose 'Bulk-In, Interface (Interface 0)', choose WinUSB and click Install.",
+   "e": "Like an interpreter between two people who speak different languages."
+  },
+  "lrpt": {
+   "t": "LRPT (Meteor's picture signal)",
+   "s": "The digital radio signal Meteor uses to send its pictures, line by line.",
+   "b": "LRPT means Low Rate Picture Transmission. The satellite scans the Earth below it and sends the picture as a digital signal while it flies. Anyone with an antenna and a dongle can receive it for free. '72k' is its speed: 72,000 symbols every second.",
+   "e": "Like a fax machine sending a page line by line, except that the page is the Earth."
+  },
+  "satdump": {
+   "t": "SatDump",
+   "s": "A free program that turns satellite signals into pictures.",
+   "b": "SatDump does the hard work: it finds the Meteor signal, follows its Doppler shift, corrects errors and builds the pictures. Jonaki starts SatDump for you with the right settings, so you never need its menus. SatDump is free, open-source software made by its own team.",
+   "e": "Jonaki is the alarm clock and the photo album; SatDump is the darkroom where the photos are developed."
+  },
+  "pipeline": {
+   "t": "Pipeline (72k / 80k)",
+   "s": "SatDump's recipe for one kind of satellite signal.",
+   "b": "A pipeline is a chain of steps: receive, demodulate, decode, make pictures. Meteor usually transmits at 72k (72,000 symbols per second) and sometimes at 80k. If a good, high pass gives no pictures, try the other one.",
+   "e": "Like a recipe: the same ingredients give the right dish only if you follow the right steps."
+  },
+  "snr": {
+   "t": "SNR (signal-to-noise ratio)",
+   "s": "How far the signal stands above the background hiss, in dB.",
+   "b": "SNR compares the satellite's signal with the noise around it. Above about 3–4 dB SatDump can usually lock on and decode. It is lowest when the satellite rises, best near its highest point, and falls again as it sets. Watch it during a recording.",
+   "e": "Like hearing a friend in a noisy market: what matters is how much louder their voice is than the crowd."
+  },
+  "channels": {
+   "t": "Channels (visible and infrared)",
+   "s": "The different kinds of light the satellite's camera sees.",
+   "b": "Meteor's camera (MSU-MR) has 6 channels, from visible light to heat (infrared), and sends three of them at a time. Visible channels need daylight; infrared channels see heat, so they work at night too. Cold, high clouds look white in infrared.",
+   "e": "Like looking at the same scene with your eyes and with a thermal camera: each shows something different."
+  },
+  "composite": {
+   "t": "Composite picture",
+   "s": "One colour picture made by mixing several channels.",
+   "b": "The satellite sends black-and-white channels. SatDump paints them red, green and blue and mixes them into colour pictures. '221' gives natural-looking colours; 'MCIR' paints the infrared picture with land and sea colours, which is useful at night.",
+   "e": "Like mixing coloured powders at Holi: three colours together make many more."
+  },
+  "ground_track": {
+   "t": "Ground track",
+   "s": "The line on the map directly below the satellite as it moves.",
+   "b": "The Earth turns underneath the satellite, so each new orbit's ground track lands further west than the last one. That is why passes come at different times and from different directions each day.",
+   "e": "Like the line a pen draws on a sheet of paper that is slowly pulled sideways."
+  },
+  "footprint": {
+   "t": "Footprint",
+   "s": "The circle of Earth from which the satellite can be seen.",
+   "b": "Anyone inside the footprint has the satellite above their horizon. Higher satellites have bigger footprints. When the footprint reaches Dibrugarh, a pass begins.",
+   "e": "Like the circle of light from a torch held above the floor: lift it higher and the circle grows."
+  },
+  "terminator": {
+   "t": "Day and night line",
+   "s": "The line on the map between the half of the Earth in daylight and the half in night.",
+   "b": "Visible-light pictures only work on the day side. Meteor comes over at roughly the same clock times every day: daytime passes give colour pictures, night passes give infrared (heat) pictures.",
+   "e": "Like the edge of the shadow on a ball held under a lamp."
+  },
+  "space_objects": {
+   "t": "Objects in space",
+   "s": "Everything Jonaki counts above you: working satellites, old satellites, rocket parts and debris.",
+   "b": "More than 10,000 working satellites circle the Earth today, most of them Starlink. At any moment, hundreds of objects are above your horizon. Most are too small or too quiet to receive, but every one has an orbit Jonaki can calculate.",
+   "e": "Like vehicles on a busy highway: you can count them all, but only a few are going your way."
+  }
+ },
+ "chapters": {
+  "start": {
+   "t": "Start here",
+   "h": ""
+  },
+  "orbits": {
+   "t": "Satellites and orbits",
+   "h": "Hundreds of satellites are flying over Dibrugarh right now. Why don't they fall down? How fast do they go? Move the satellite below and watch."
+  },
+  "sky": {
+   "t": "Where to look in the sky",
+   "h": "Two numbers tell you exactly where a satellite is in your sky: how high (elevation) and which direction (azimuth). Your own fist is a measuring tool!"
+  },
+  "pass": {
+   "t": "A satellite pass",
+   "h": "A satellite stays in your sky for only a few minutes at a time. Learn how to pick the best passes."
+  },
+  "radio": {
+   "t": "Radio waves",
+   "h": "Satellites talk to us with radio waves: invisible light that travels 300,000 km every second. The size of the waves decides the size of your antenna."
+  },
+  "doppler": {
+   "t": "The Doppler effect",
+   "h": "Why does a satellite's frequency slide while it passes? For the same reason an ambulance siren changes its sound. Press Play and watch."
+  },
+  "tle": {
+   "t": "Orbit data (TLE)",
+   "h": "How does Jonaki know when a satellite will come? From two short lines of numbers. Let's decode them."
+  },
+  "sdr": {
+   "t": "Your radio",
+   "h": "A small USB radio, a laptop and the right settings. Here is what each setting does, with a pretend spectrum to experiment with."
+  },
+  "pictures": {
+   "t": "Pictures from Meteor",
+   "h": "How does a picture travel 830 km through the air into your laptop? Follow its path from the satellite's camera to your screen."
+  },
+  "map": {
+   "t": "Reading the map",
+   "h": "The map shows where satellites are, where they can be seen from, and where it is day or night."
+  }
+ },
+ "quiz": {
+  "orbits_1": {
+   "q": "Why doesn't a satellite fall to the ground?",
+   "a": [
+    "It moves sideways so fast that the Earth curves away below it",
+    "There is no gravity in space",
+    "Its engines keep pushing it up"
+   ],
+   "w": "Gravity is still strong up there. The satellite keeps falling, but its sideways speed makes it keep missing the Earth."
+  },
+  "orbits_2": {
+   "q": "About how long does Meteor take to go once around the Earth?",
+   "a": [
+    "About 100 minutes",
+    "About 24 hours",
+    "About 10 minutes"
+   ],
+   "w": "Meteor is a low satellite, about 830 km up, so one trip takes about 101 minutes."
+  },
+  "orbits_3": {
+   "q": "Why does a dish-TV antenna never need to move?",
+   "a": [
+    "Its satellite goes round once a day, as fast as the Earth turns",
+    "TV signals bend around the Earth",
+    "The dish looks at the whole sky at once"
+   ],
+   "w": "At 35,786 km a satellite takes exactly one day per trip, so it seems to stand still above one place."
+  },
+  "sky_1": {
+   "q": "A satellite is at elevation 90°. Where do you look?",
+   "a": [
+    "Straight up",
+    "At the horizon",
+    "To the north"
+   ],
+   "w": "0° is the horizon and 90° is straight overhead."
+  },
+  "sky_2": {
+   "q": "Which direction is azimuth 90°?",
+   "a": [
+    "East",
+    "North",
+    "West"
+   ],
+   "w": "Azimuth starts at North (0°) and turns clockwise: East 90°, South 180°, West 270°."
+  },
+  "sky_3": {
+   "q": "About how much sky does your fist cover with your arm held straight out?",
+   "a": [
+    "About 10°",
+    "About 45°",
+    "About 1°"
+   ],
+   "w": "One fist ≈ 10°. Three fists above the horizon ≈ 30° elevation."
+  },
+  "pass_1": {
+   "q": "Which pass is best for pictures?",
+   "a": [
+    "Highest point 65°",
+    "Highest point 25°",
+    "Highest point 12°"
+   ],
+   "w": "Higher passes come closer, give stronger signals and last longer."
+  },
+  "pass_2": {
+   "q": "About how long does a good Meteor pass last?",
+   "a": [
+    "About 10–15 minutes",
+    "About 2 hours",
+    "About 30 seconds"
+   ],
+   "w": "A low satellite crosses the whole sky in at most about 15 minutes."
+  },
+  "pass_3": {
+   "q": "When can you receive a satellite's signal?",
+   "a": [
+    "Only while it is above your horizon",
+    "At any time of day or night",
+    "Only when it is exactly overhead"
+   ],
+   "w": "Its radio waves can't pass through the Earth, so you receive it only during a pass."
+  },
+  "radio_1": {
+   "q": "What does 137.9 MHz mean?",
+   "a": [
+    "The wave wiggles 137.9 million times every second",
+    "The satellite is 137.9 km away",
+    "The signal is 137.9 m long"
+   ],
+   "w": "1 MHz = one million wiggles per second."
+  },
+  "radio_2": {
+   "q": "If the frequency goes up, the wavelength…",
+   "a": [
+    "gets shorter",
+    "gets longer",
+    "stays the same"
+   ],
+   "w": "Wavelength = speed of light ÷ frequency. Faster wiggles make shorter waves."
+  },
+  "radio_3": {
+   "q": "Why is the antenna placed outside?",
+   "a": [
+    "So that it has a clear view of the sky",
+    "Because rain makes signals stronger",
+    "To keep the room cool"
+   ],
+   "w": "Walls, roofs and trees weaken the signal. An open view of the sky gives the strongest signal."
+  },
+  "doppler_1": {
+   "q": "When a satellite comes towards you, the frequency you receive is…",
+   "a": [
+    "a little higher",
+    "a little lower",
+    "exactly the same"
+   ],
+   "w": "The waves are squeezed together as the satellite comes closer, so the frequency rises."
+  },
+  "doppler_2": {
+   "q": "When is the Doppler shift zero?",
+   "a": [
+    "At the highest point of the pass",
+    "When the satellite rises",
+    "When the satellite sets"
+   ],
+   "w": "At the highest point the satellite is neither coming closer nor going away."
+  },
+  "doppler_3": {
+   "q": "Which everyday sound shows the Doppler effect?",
+   "a": [
+    "An ambulance siren driving past",
+    "A ringing school bell",
+    "A radio playing music"
+   ],
+   "w": "The siren sounds higher as it comes towards you and lower after it has passed."
+  },
+  "tle_1": {
+   "q": "What does a TLE describe?",
+   "a": [
+    "A satellite's orbit",
+    "A satellite's pictures",
+    "The weather"
+   ],
+   "w": "A TLE is two lines of numbers describing the orbit. Jonaki uses it to predict passes."
+  },
+  "tle_2": {
+   "q": "Why should orbit data be updated every few days?",
+   "a": [
+    "Small forces slowly change the orbit",
+    "The numbers expire like a ticket",
+    "Satellites change their names"
+   ],
+   "w": "Thin air and other small forces change orbits, so old data drifts from the truth."
+  },
+  "tle_3": {
+   "q": "What is a NORAD ID?",
+   "a": [
+    "A satellite's unique catalogue number",
+    "The satellite's frequency",
+    "The country that owns it"
+   ],
+   "w": "Like a roll number, it never changes and is never repeated."
+  },
+  "sdr_1": {
+   "q": "What happens if the gain is far too high?",
+   "a": [
+    "The radio overloads and fake signals appear",
+    "The pictures become sharper",
+    "The satellite comes closer"
+   ],
+   "w": "Strong nearby signals overload the radio. Turn the gain down a little."
+  },
+  "sdr_2": {
+   "q": "When should you switch the bias tee on?",
+   "a": [
+    "Only when an LNA needs power through the cable",
+    "Always",
+    "Only at night"
+   ],
+   "w": "Without an LNA it is not needed, and some antennas short-circuit this power."
+  },
+  "sdr_3": {
+   "q": "What does Zadig do?",
+   "a": [
+    "Installs the Windows driver for the dongle",
+    "Draws maps",
+    "Downloads orbit data"
+   ],
+   "w": "Zadig installs the WinUSB driver so that SatDump can use the dongle as a radio."
+  },
+  "pictures_1": {
+   "q": "On which frequency does Meteor usually send its pictures?",
+   "a": [
+    "137.9 MHz",
+    "145.8 MHz",
+    "93.5 MHz"
+   ],
+   "w": "Meteor's main picture frequency is 137.9 MHz; 137.1 MHz is the backup."
+  },
+  "pictures_2": {
+   "q": "Which channels still work at night?",
+   "a": [
+    "Infrared (heat) channels",
+    "Visible-light channels",
+    "None of them"
+   ],
+   "w": "Infrared channels see heat, so they work without sunlight."
+  },
+  "pictures_3": {
+   "q": "What does the SNR tell you?",
+   "a": [
+    "How far the signal stands above the noise",
+    "The satellite's height",
+    "The size of the picture"
+   ],
+   "w": "The higher the SNR, the cleaner the signal. Above about 3–4 dB SatDump can usually decode."
+  },
+  "map_1": {
+   "q": "What is a satellite's footprint?",
+   "a": [
+    "The area of Earth from which the satellite can be seen",
+    "The satellite's shadow",
+    "The place where its rocket landed"
+   ],
+   "w": "If you are inside the footprint, the satellite is above your horizon."
+  },
+  "map_2": {
+   "q": "Why do passes come at different times each day?",
+   "a": [
+    "The Earth turns under the orbit",
+    "Satellites rest at night",
+    "The satellite changes its orbit every day"
+   ],
+   "w": "Each orbit's ground track lands further west, because the Earth keeps turning below."
+  },
+  "map_3": {
+   "q": "Visible-light pictures only work…",
+   "a": [
+    "on the day side of the Earth",
+    "on the night side",
+    "over the sea"
+   ],
+   "w": "Visible light needs sunlight. On the night side, the infrared channels still work."
+  }
+ },
+ "facts": [
+  "The ISS travels at about 28,000 km/h: Dibrugarh to Guwahati in under a minute.",
+  "Meteor flies about 830 km up: roughly the straight-line distance from Dibrugarh to Kolkata.",
+  "Radio waves travel 300,000 km every second, so Meteor's signal reaches you in about 3 thousandths of a second.",
+  "Your RTL-SDR dongle began life as a TV stick. Curious hackers found that it could listen to almost anything.",
+  "A satellite in orbit is falling all the time. It just keeps missing the Earth.",
+  "Meteor's camera sees a strip of Earth about 2,800 km wide: enough to cover all of North-East India in one sweep.",
+  "A TV dish points at a satellite 35,786 km away: almost three times the width of the Earth.",
+  "Infrared pictures show heat: the tops of tall storm clouds can be colder than −60 °C.",
+  "The first artificial satellite, Sputnik 1, was launched in 1957. All it did was go 'beep-beep'.",
+  "India's first satellite, Aryabhata, was launched in 1975.",
+  "More than 10,000 working satellites circle the Earth today. Most of them are Starlink internet satellites.",
+  "The Doppler shift at 137.9 MHz is tiny, about 3 kHz or 0.002%, yet without following it the pictures could not be decoded.",
+  "A QFH antenna hears the whole sky at once, so it never has to turn to follow a satellite.",
+  "Weather satellites like Meteor pass over every place on Earth at least twice a day: once in daylight and once at night.",
+  "Astronauts on the ISS sometimes talk with schools by radio, on 145.8 MHz."
+ ]
+}

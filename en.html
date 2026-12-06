@@ -1,0 +1,55 @@
+<html><body style="font-size:11pt">
+<h1>Beginner's guide</h1>
+<p>This app tells you <b>when</b> satellites fly over your station, <b>where</b> to look, and <b>what to do</b> to receive their signals.</p>
+
+<h2>1. Quick start (5 steps)</h2>
+<ol>
+<li>Click <b>Update orbit data</b> at the top right (needs internet, about once a week).</li>
+<li>Open <b>Upcoming passes</b>. The green card at the top shows your <b>next good pass</b>.</li>
+<li>Click <b>How do I receive this pass?</b> - you get step-by-step instructions for that satellite.</li>
+<li>Keep the app running. It alerts you <b>60 minutes and 10 minutes</b> before the pass, and when it rises.</li>
+<li>After the pass, write what happened in the <b>Observation log</b>.</li>
+</ol>
+
+<h2>2. What you need</h2>
+<table border="1" cellspacing="0" cellpadding="6">
+<tr><td><b>Antenna</b></td><td>V-dipole (first days) or QFH (best) for 137 MHz weather satellites. A handheld Yagi for 145 / 435 MHz CubeSats.</td></tr>
+<tr><td><b>Receiver</b></td><td>RTL-SDR dongle (RTL-SDR Blog V3 or V4).</td></tr>
+<tr><td><b>Software</b></td><td><b>SatDump</b> (weather pictures) and <b>SDR++</b> (listen to and watch signals). Both are free.</td></tr>
+<tr><td><b>This app</b></td><td>Tells you when and where, and keeps your records.</td></tr>
+</table>
+
+<h2>3. Your first weather image</h2>
+<ol>
+<li>In <b>Upcoming passes</b>, choose a <b>METEOR</b> pass marked <b>Excellent</b> or <b>Good</b>.</li>
+<li>Click <b>How do I receive this pass?</b> and follow the steps.</li>
+<li>Your first try may not work - that is normal. Try again with a higher pass.</li>
+<li>Daytime passes give colour pictures; night passes give infrared (heat) pictures.</li>
+</ol>
+
+<h2>4. What the words mean</h2>
+<table border="1" cellspacing="0" cellpadding="6">
+<tr><td><b>Pass</b></td><td>One trip of a satellite across your sky, from rising to setting (usually 10-15 minutes).</td></tr>
+<tr><td><b>Rise / Set</b></td><td>When it comes up over the horizon / goes down below it.</td></tr>
+<tr><td><b>Elevation</b></td><td>How high in the sky: 0° = horizon, 90° = straight overhead. Higher = stronger signal.</td></tr>
+<tr><td><b>Azimuth</b></td><td>Compass direction: 0° = North, 90° = East, 180° = South, 270° = West.</td></tr>
+<tr><td><b>Doppler</b></td><td>The frequency rises as the satellite comes closer and falls as it moves away - like the horn of a passing train.</td></tr>
+<tr><td><b>Orbit data (TLE)</b></td><td>Two lines of numbers that describe a satellite's orbit. They get old, so update them every week.</td></tr>
+<tr><td><b>NORAD ID</b></td><td>A satellite's catalogue number.</td></tr>
+<tr><td><b>Downlink</b></td><td>The frequency a satellite transmits on.</td></tr>
+<tr><td><b>LRPT</b></td><td>The digital picture signal sent by Meteor weather satellites.</td></tr>
+</table>
+
+<h2>5. If something does not work</h2>
+<table border="1" cellspacing="0" cellpadding="6">
+<tr><td><b>No passes in the list</b></td><td>Tick satellites in the list on the left. Update the orbit data. In Settings, lower "Show passes higher than".</td></tr>
+<tr><td><b>Orbit data age is red</b></td><td>Connect to the internet and click <b>Update orbit data</b>.</td></tr>
+<tr><td><b>No alerts</b></td><td>In Settings, tick "Show pass alerts". In Windows, allow notifications and turn off Focus assist / Do not disturb. Keep the app running.</td></tr>
+<tr><td><b>Noisy or broken picture</b></td><td>Put the antenna outside with a clear view of the sky, use passes higher than 40°, keep the cable short. An FM filter helps in towns.</td></tr>
+<tr><td><b>The window disappeared</b></td><td>It is still running near the clock (system tray). Click the icon to open it again.</td></tr>
+</table>
+
+<h2>6. Your data</h2>
+<p>The observation log and exported tables are saved in <b>Documents\JonakiTracker</b> and open in Excel.</p>
+<p>Open the <b>Help</b> menu (top right) any time to repeat the guided tour.</p>
+</body></html>
