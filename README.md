@@ -1,5 +1,7 @@
 # UpagrahaPath
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917843.svg)](https://doi.org/10.5281/zenodo.24917843)
+
 Real-time satellite tracker and ground-station learning app in Assamese (অসমীয়া), English and Hindi (हिन्दी).
 
 A Windows app for the UpagrahaPath Ground Station, Dibrugarh. It works in **Assamese, English and Hindi**, and it is made for **beginners**.
@@ -175,4 +177,6 @@ UpagrahaPath/
 ## Licence and citation
 
 Code: MIT licence (see `LICENSE`). Third-party parts keep their own licences (see `THIRD_PARTY_LICENSES.txt`).
-To cite this software, use `CITATION.cff` (GitHub shows a "Cite this repository" button) or the Zenodo DOI of the release.
+To cite this software, use `CITATION.cff` (GitHub shows a "Cite this repository" button) or:
+
+Talukdar, A. (2026). *UpagrahaPath* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24917843

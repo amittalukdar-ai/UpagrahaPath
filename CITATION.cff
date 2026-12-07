@@ -8,6 +8,7 @@ authors:
     given-names: "Amit"
     affiliation: "Dibrugarh University"
 version: "1.0.1"
+doi: "10.5281/zenodo.24917843"
 date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/amittalukdar-ai/UpagrahaPath"
