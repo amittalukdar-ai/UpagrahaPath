@@ -32,7 +32,7 @@ CURATED = {
     },
 }
 
-# Satellites whose pictures SatDump can make for Jonaki automatically.
+# Satellites whose pictures SatDump can make for UpagrahaPath automatically.
 METEOR_NORADS = {57166, 59051}
 
 

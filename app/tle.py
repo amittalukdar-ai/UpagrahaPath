@@ -18,7 +18,7 @@ from .satellites import CURATED
 
 GROUPS = ["stations", "weather", "amateur"]
 CELESTRAK_URL = "https://celestrak.org/NORAD/elements/gp.php?GROUP={group}&FORMAT=tle"
-USER_AGENT = "JonakiSatelliteTracker/0.1 (educational ground station, Dibrugarh)"
+USER_AGENT = "UpagrahaPath/1.0 (educational ground station, Dibrugarh)"
 
 # CelesTrak asks users not to download the same data more than once every 2 hours.
 MIN_DOWNLOAD_INTERVAL_S = 2 * 3600

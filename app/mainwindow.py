@@ -1389,7 +1389,7 @@ class MainWindow(QMainWindow):
 
     def _save_settings(self) -> None:
         s = self.settings
-        s["station_name"] = self.st_name.text().strip() or "Jonaki Ground Station"
+        s["station_name"] = self.st_name.text().strip() or "UpagrahaPath Ground Station"
         s["preset"] = self.st_preset.currentData() or "custom"
         s["lat"] = round(self.st_lat.value(), 4)
         s["lon"] = round(self.st_lon.value(), 4)

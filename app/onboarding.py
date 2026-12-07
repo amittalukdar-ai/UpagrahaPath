@@ -270,7 +270,7 @@ class WelcomeWizard(QDialog):
         v.insertWidget(0, hello)
         logo = QLabel()
         logo.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        logo.setPixmap(QPixmap(resource("assets", "jonaki.png")).scaled(
+        logo.setPixmap(QPixmap(resource("assets", "upagrahapath.png")).scaled(
             88, 88, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation))
         v.insertWidget(0, logo)
         v.addSpacing(12)
@@ -418,7 +418,7 @@ class WelcomeWizard(QDialog):
 
     def _save_location(self):
         s = self.main.settings
-        s["station_name"] = self.loc_name.text().strip() or "Jonaki Ground Station"
+        s["station_name"] = self.loc_name.text().strip() or "UpagrahaPath Ground Station"
         s["preset"] = self.loc_preset.currentData() or "custom"
         s["lat"] = round(self.loc_lat.value(), 4)
         s["lon"] = round(self.loc_lon.value(), 4)

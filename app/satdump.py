@@ -1,6 +1,6 @@
-"""Jonaki and SatDump working together.
+"""UpagrahaPath and SatDump working together.
 
-SatDump (https://www.satdump.org, GPL-3) is a separate program. Jonaki never
+SatDump (https://www.satdump.org, GPL-3) is a separate program. UpagrahaPath never
 copies its code: it finds satdump.exe, starts it with the right settings for a
 Meteor pass, reads the messages SatDump prints, and collects the pictures.
 
@@ -90,7 +90,7 @@ def explain_line(line: str) -> str | None:
 def candidate_paths() -> list[str]:
     """Places where satdump.exe usually ends up."""
     found = []
-    env = os.environ.get("JONAKI_SATDUMP")
+    env = os.environ.get("UPAGRAHAPATH_SATDUMP")
     if env:
         found.append(env)
     w = shutil.which("satdump")
@@ -241,7 +241,7 @@ def _ascii_safe(path: str, *parts: str) -> str:
     """SatDump on Windows can stumble over non-English letters in folder names."""
     d = os.path.join(path, *parts)
     if IS_WIN and not d.isascii():
-        d = os.path.join(os.environ.get("SystemDrive", "C:") + "\\", "JonakiTracker", *parts)
+        d = os.path.join(os.environ.get("SystemDrive", "C:") + "\\", "UpagrahaPath", *parts)
     os.makedirs(d, exist_ok=True)
     return d
 
@@ -258,7 +258,7 @@ def safe_name(text: str) -> str:
     return re.sub(r"[^A-Za-z0-9]+", "-", text).strip("-") or "satellite"
 
 
-META_FILE = "jonaki_pass.json"
+META_FILE = "upagrahapath_pass.json"
 
 
 def write_meta(folder: str, meta: dict) -> None:
@@ -292,7 +292,7 @@ def find_cadu(folder: str) -> str | None:
 
 
 def keep_awake(on: bool) -> None:
-    """Stop Windows from going to sleep while Jonaki waits for or records a pass.
+    """Stop Windows from going to sleep while UpagrahaPath waits for or records a pass.
     (Closing the laptop lid can still put it to sleep.)"""
     if not IS_WIN:
         return

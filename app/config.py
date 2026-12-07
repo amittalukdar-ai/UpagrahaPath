@@ -1,7 +1,7 @@
 """User settings and data folders.
 
-Settings live in %APPDATA%\\JonakiTracker\\settings.json on Windows.
-Collected data (observation log, CSV exports) goes to Documents\\JonakiTracker
+Settings live in %APPDATA%\\UpagrahaPath\\settings.json on Windows.
+Collected data (observation log, CSV exports) goes to Documents\\UpagrahaPath
 so it is easy to find.
 """
 
@@ -26,7 +26,7 @@ PRESETS = {
 
 DEFAULTS = {
     "language": "as",
-    "station_name": "Jonaki Ground Station",
+    "station_name": "UpagrahaPath Ground Station",
     "preset": "dibrugarh",
     "lat": PRESETS["dibrugarh"][0],
     "lon": PRESETS["dibrugarh"][1],

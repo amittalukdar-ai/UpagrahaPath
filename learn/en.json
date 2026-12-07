@@ -39,13 +39,13 @@
   "min_elevation": {
    "t": "Minimum elevation",
    "s": "Passes that never climb higher than this are not shown.",
-   "b": "Very low passes are far away and usually blocked by trees and houses, so they rarely give good signals. Jonaki hides them to keep your list useful. 20° is a good start; lower it if your antenna has a clear, open view.",
+   "b": "Very low passes are far away and usually blocked by trees and houses, so they rarely give good signals. UpagrahaPath hides them to keep your list useful. 20° is a good start; lower it if your antenna has a clear, open view.",
    "e": "Like the wall around your courtyard: a kite flying lower than the wall stays hidden from you."
   },
   "coordinates": {
    "t": "Latitude, longitude and height",
-   "s": "Your exact place on Earth, which Jonaki needs for its calculations.",
-   "b": "Latitude says how far north of the equator you are (Dibrugarh: about 27.5° N). Longitude says how far east of Greenwich in London (Dibrugarh: about 94.9° E). Height is above sea level. With these, Jonaki works out when and where each satellite appears in your sky.",
+   "s": "Your exact place on Earth, which UpagrahaPath needs for its calculations.",
+   "b": "Latitude says how far north of the equator you are (Dibrugarh: about 27.5° N). Longitude says how far east of Greenwich in London (Dibrugarh: about 94.9° E). Height is above sea level. With these, UpagrahaPath works out when and where each satellite appears in your sky.",
    "e": "Like an address for the whole planet: latitude is the street, longitude is the house number."
   },
   "pass": {
@@ -74,7 +74,7 @@
   },
   "quality": {
    "t": "Pass quality",
-   "s": "Jonaki's simple rating of a pass, based on its highest point.",
+   "s": "UpagrahaPath's simple rating of a pass, based on its highest point.",
    "b": "Excellent: higher than 60°. Good: 35–60°. Fair: lower than that. Excellent and good passes give the best signals and the biggest pictures. Fair passes are worth a try if your antenna has an open view.",
    "e": "Like a weather forecast that simply says 'sunny', 'cloudy' or 'rainy'."
   },
@@ -117,7 +117,7 @@
   "tle": {
    "t": "TLE (orbit data)",
    "s": "Two lines of numbers that describe a satellite's orbit.",
-   "b": "A TLE (two-line element set) is a snapshot of an orbit: its tilt, its roundness, how many trips it makes each day, and when the snapshot was taken. Jonaki downloads fresh TLEs from CelesTrak and uses them to calculate every pass.",
+   "b": "A TLE (two-line element set) is a snapshot of an orbit: its tilt, its roundness, how many trips it makes each day, and when the snapshot was taken. UpagrahaPath downloads fresh TLEs from CelesTrak and uses them to calculate every pass.",
    "e": "Like a train timetable: with it, you can work out when the train will reach your station."
   },
   "norad": {
@@ -129,7 +129,7 @@
   "tle_age": {
    "t": "Age of orbit data",
    "s": "How old the orbit snapshot (TLE) is. Fresher data gives more accurate times.",
-   "b": "Thin air and other small forces slowly change every orbit, so an old snapshot slowly drifts from the truth. After a few days, predicted times can be off by seconds; after a few weeks, by minutes. Jonaki updates the data by itself when it is older than 2 days.",
+   "b": "Thin air and other small forces slowly change every orbit, so an old snapshot slowly drifts from the truth. After a few days, predicted times can be off by seconds; after a few weeks, by minutes. UpagrahaPath updates the data by itself when it is older than 2 days.",
    "e": "Like a map of a growing town: the newer the map, the more you can trust it."
   },
   "sdr": {
@@ -171,8 +171,8 @@
   "satdump": {
    "t": "SatDump",
    "s": "A free program that turns satellite signals into pictures.",
-   "b": "SatDump does the hard work: it finds the Meteor signal, follows its Doppler shift, corrects errors and builds the pictures. Jonaki starts SatDump for you with the right settings, so you never need its menus. SatDump is free, open-source software made by its own team.",
-   "e": "Jonaki is the alarm clock and the photo album; SatDump is the darkroom where the photos are developed."
+   "b": "SatDump does the hard work: it finds the Meteor signal, follows its Doppler shift, corrects errors and builds the pictures. UpagrahaPath starts SatDump for you with the right settings, so you never need its menus. SatDump is free, open-source software made by its own team.",
+   "e": "UpagrahaPath is the alarm clock and the photo album; SatDump is the darkroom where the photos are developed."
   },
   "pipeline": {
    "t": "Pipeline (72k / 80k)",
@@ -218,8 +218,8 @@
   },
   "space_objects": {
    "t": "Objects in space",
-   "s": "Everything Jonaki counts above you: working satellites, old satellites, rocket parts and debris.",
-   "b": "More than 10,000 working satellites circle the Earth today, most of them Starlink. At any moment, hundreds of objects are above your horizon. Most are too small or too quiet to receive, but every one has an orbit Jonaki can calculate.",
+   "s": "Everything UpagrahaPath counts above you: working satellites, old satellites, rocket parts and debris.",
+   "b": "More than 10,000 working satellites circle the Earth today, most of them Starlink. At any moment, hundreds of objects are above your horizon. Most are too small or too quiet to receive, but every one has an orbit UpagrahaPath can calculate.",
    "e": "Like vehicles on a busy highway: you can count them all, but only a few are going your way."
   }
  },
@@ -250,7 +250,7 @@
   },
   "tle": {
    "t": "Orbit data (TLE)",
-   "h": "How does Jonaki know when a satellite will come? From two short lines of numbers. Let's decode them."
+   "h": "How does UpagrahaPath know when a satellite will come? From two short lines of numbers. Let's decode them."
   },
   "sdr": {
    "t": "Your radio",
@@ -408,7 +408,7 @@
     "A satellite's pictures",
     "The weather"
    ],
-   "w": "A TLE is two lines of numbers describing the orbit. Jonaki uses it to predict passes."
+   "w": "A TLE is two lines of numbers describing the orbit. UpagrahaPath uses it to predict passes."
   },
   "tle_2": {
    "q": "Why should orbit data be updated every few days?",

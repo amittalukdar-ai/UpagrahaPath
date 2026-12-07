@@ -1,6 +1,6 @@
-"""Receive tab: Jonaki runs SatDump for each Meteor pass.
+"""Receive tab: UpagrahaPath runs SatDump for each Meteor pass.
 
-The person never needs SatDump's own menus: Jonaki finds SatDump, checks the
+The person never needs SatDump's own menus: UpagrahaPath finds SatDump, checks the
 setup, starts SatDump a minute before the satellite rises, shows the live
 signal strength, and hands the pictures to the Pictures tab.
 """

@@ -1,4 +1,4 @@
-"""Pictures tab: every pass Jonaki recorded, with a simple explanation of
+"""Pictures tab: every pass UpagrahaPath recorded, with a simple explanation of
 what each picture shows, and a 'make a shareable picture' button."""
 
 import os
@@ -394,7 +394,7 @@ class PicturesTab(QWidget):
                 when = local(datetime.fromisoformat(meta["rise"])).strftime("%d-%m-%Y %H:%M")
             except ValueError:
                 pass
-        station = self.settings.get("station_name", "Jonaki Ground Station")
+        station = self.settings.get("station_name", "UpagrahaPath Ground Station")
         title = f"{sat} · {friendly(path)}"
         line2 = " · ".join(x for x in (when, tr("pic_received_by", station=station)) if x)
         line3 = tr("pic_share_footer")

@@ -7,10 +7,10 @@ authors:
   - family-names: "Talukdar"
     given-names: "Amit"
     affiliation: "Dibrugarh University"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-07
 license: MIT
-repository-code: "https://github.com/YOUR-GITHUB-USERNAME/UpagrahaPath"
+repository-code: "https://github.com/amittalukdar-ai/UpagrahaPath"
 keywords:
   - satellite-tracker
   - assamese
